@@ -210,12 +210,3 @@ ex) 리뷰어에게 전달할 내용
 - [역할분담](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C#-%EC%97%AD%ED%95%A0%EB%B6%84%EB%8B%B4)
 
 - [회고](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%ED%8C%80%EC%9B%90-%EC%86%8C%EA%B0%9C#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%EB%A5%BC-%EB%A7%88%EC%B9%98%EB%A9%B0)
-
-## 📅 개발과정
-
-- [프로젝트 기획](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95#-%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D)
-
-- [1차 기능 구현](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95#-1%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
-
-- [2차 기능 구현](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95#-2%EC%B0%A8-%EA%B8%B0%EB%8A%A5-%EA%B5%AC%ED%98%84)
-- [QA 및 리팩토링](https://github.com/FRONTENDBOOTCAMP-13th/Final-13-13tachi/wiki/%EA%B0%9C%EB%B0%9C-%EA%B3%BC%EC%A0%95#-qa-%EB%B0%8F-%EB%A6%AC%ED%8C%A9%ED%86%A0%EB%A7%81)
