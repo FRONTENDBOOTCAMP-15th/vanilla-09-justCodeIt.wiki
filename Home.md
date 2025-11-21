@@ -1,8 +1,7 @@
 
 
-#  UgVeg : 흙내음 상점🌿
-> **버려지는 못난이 농산물을 합리적인 가격에 제공하고,**
- **그 농산물로 만든 레시피를 함께 나누는 커뮤니티 기반 쇼핑 플랫폼**
+#  Juse Code It : NIKE 프로젝트
+> **나이키 홈페이지 구현 프로젝트**
 <br/>
 
 ![main](https://github.com/user-attachments/assets/6a61582b-6bed-412f-86b6-8673817c1877)
