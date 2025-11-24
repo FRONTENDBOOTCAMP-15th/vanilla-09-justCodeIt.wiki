@@ -45,9 +45,8 @@
  ┃ ┣ 🎲icons
  ┃ ┗ 🖼️img
  ┣ 📂components
- ┃ ┣ 📝header-footer.ts
- ┃ ┣ 💌recommend.html
- ┃ ┗ 💌recommend.ts
+ ┃ ┣ 📝header-footer
+ ┃ ┗ 💌recommend
  ┣ 📂pages
  ┃ ┣ 🛒cart
  ┃ ┣ 🏠home
